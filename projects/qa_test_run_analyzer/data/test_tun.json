@@ -1,0 +1,53 @@
+{
+  "run_id": "RUN-001",
+  "project": "E-commerce Platform",
+  "environment": "staging",
+  "started_at": "2026-12-15T10:00:00Z",
+  "duration_seconds": 128.5,
+  "tests": [
+    {
+      "test_id": "TC-001",
+      "name": "User Login",
+      "status": "passed",
+      "priority": "high",
+      "duration_seconds": 2.4
+    },
+    {
+      "test_id": "TC-002",
+      "name": "Add Product to Cart",
+      "status": "passed",
+      "priority": "medium",
+      "duration_seconds": 3.8
+    },
+    {
+      "test_id": "TC-003",
+      "name": "Payment Processing",
+      "status": "failed",
+      "priority": "critical",
+      "duration_seconds": 5.2,
+      "error_message": "Payment gateway returned HTTP 500"
+    },
+    {
+      "test_id": "TC-004",
+      "name": "Password Recovery",
+      "status": "skipped",
+      "priority": "high",
+      "duration_seconds": 0
+    },
+    {
+      "test_id": "TC-005",
+      "name": "User Registration",
+      "status": "failed",
+      "priority": "low",
+      "duration_seconds": 4.1,
+      "error_message": "Expected HTTP 201, received HTTP 400"
+    },
+    {
+      "test_id": "TC-006",
+      "name": "Product Search",
+      "status": "passed",
+      "priority": "medium",
+      "duration_seconds": 1.7
+    }
+  ]
+}
