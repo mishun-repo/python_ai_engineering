@@ -20,16 +20,6 @@
 import json
 from pathlib import Path
 
-def load_test_run(file_path: Path):
-    location = str(file_path)
-    
-    with open(location, mode="r", encoding="utf-8") as file:
-        data = json.load(file)
-    return data
-
-def get_test_run_data(data):
-    return {
-        "Run ID: ": data["run_id"],
-        "Project: ": data["project"],
-        "Total tests: ": len(data["tests"]),
-    }
+def load_test_run(file_path: str | Path):
+    with open(file_path, mode="r", encoding="utf-8") as file:
+        return json.load(file)
